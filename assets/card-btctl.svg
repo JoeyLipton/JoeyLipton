@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="520" height="300" viewBox="0 0 520 300" role="img" aria-labelledby="title desc">
+  <title id="title">btctl</title>
+  <desc id="desc">btctl, written in Go: a Bluetooth manager for tiling window manager setups, with a rofi or dmenu picker, a status-bar line and a scriptable CLI on BlueZ. Its pairing agent only answers the device you asked for.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Cascadia Mono", "JetBrains Mono", "Liberation Mono", "DejaVu Sans Mono", "Noto Sans Mono", monospace; white-space: pre; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x=".5" y=".5" width="519" height="299" rx="12" fill="#0a0e13" stroke="#1d2631"/>
+
+  <text class="mono" x="28" y="54" font-size="30" font-weight="700" fill="#e6edf3">btctl</text>
+  <g class="mono" font-size="13">
+    <rect x="304" y="31" width="54" height="26" rx="13" fill="#111821" stroke="#233041"/>
+    <circle cx="321" cy="44" r="5" fill="#00add8"/>
+    <text x="332" y="48.5" fill="#c9d4df">Go</text>
+    <rect x="366" y="31" width="126" height="26" rx="13" fill="#111821" stroke="#233041"/>
+    <text x="429" y="48.5" fill="#c9d4df" text-anchor="middle">BlueZ · D-Bus</text>
+  </g>
+
+  <g class="sans" font-size="15" fill="#9fb0c2">
+    <text x="28" y="88">Bluetooth for tiling-WM setups: a rofi/dmenu picker,</text>
+    <text x="28" y="110">a status-bar line and a scriptable CLI on BlueZ.</text>
+  </g>
+
+  <rect x="28" y="128" width="464" height="100" rx="8" fill="#06090d" stroke="#18212b"/>
+  <g class="mono" font-size="12.5">
+    <text x="44" y="155"><tspan fill="#5ee28f">$</tspan><tspan fill="#c9d4df"> btctl list</tspan></text>
+    <text x="44" y="181"><tspan fill="#5ee28f">[connected]</tspan><tspan fill="#c9d4df">  WH-1000XM4        </tspan><tspan fill="#8796a8">AA:BB:CC:DD:EE:FF</tspan><tspan fill="#c9d4df">  80%</tspan></text>
+    <text x="44" y="205"><tspan fill="#6cb6ff">[paired   ]</tspan><tspan fill="#c9d4df">  Logitech MX Keys  </tspan><tspan fill="#8796a8">11:22:33:44:55:66</tspan></text>
+  </g>
+
+  <path d="M35 245 l7 -3 l7 3 v5 c0 4.5 -3 7.5 -7 9 c-4 -1.5 -7 -4.5 -7 -9 z" fill="none" stroke="#5ee28f" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"/>
+  <path d="M38.8 250.6 l2.3 2.3 l4.2 -4.4" fill="none" stroke="#5ee28f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+  <text class="sans" x="56" y="256" font-size="13.5" fill="#c9d4df">Scoped pairing agent: only answers the device you asked for</text>
+
+  <text class="mono" x="28" y="282" font-size="12" fill="#6f7f92">static binary · amd64 · arm64 · armv7 · armv6 · MIT</text>
+</svg>
