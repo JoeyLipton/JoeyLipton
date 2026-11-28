@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1200" height="384" viewBox="0 0 1200 384" role="img" aria-labelledby="title desc">
-  <title id="title">joeylipton</title>
-  <desc id="desc">A terminal window. whoami prints joeylipton, Senior Security Engineer, small sharp Linux tools. ls ~/tools lists btctl, paperlike, subnet_enum and ScreenshotExcluder.</desc>
+  <title id="title">Harman Sohi</title>
+  <desc id="desc">A terminal window. whoami prints jl64, Senior Security Engineer, small sharp Linux tools. ls ~/tools lists btctl, paperlike, subnet_enum and ScreenshotExcluder.</desc>
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Cascadia Mono", "JetBrains Mono", "Liberation Mono", "DejaVu Sans Mono", "Noto Sans Mono", monospace; white-space: pre; }
     .in { animation: in .5s ease-out both; }
