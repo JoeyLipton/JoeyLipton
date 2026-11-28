@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://joeylipton.ca"><b>Blog &amp; HTB writeups</b></a> &nbsp;·&nbsp;
-  <a href="https://jl1.ca"><b>XSS Tester</b></a> &nbsp;·&nbsp;
   <a href="https://joeylipton.ca/jlpub.asc"><b>PGP key</b></a>
 </p>
 
