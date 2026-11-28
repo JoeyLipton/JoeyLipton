@@ -28,7 +28,7 @@
     <circle cx="28" cy="22" r="6" fill="#ff5f57"/>
     <circle cx="50" cy="22" r="6" fill="#febc2e"/>
     <circle cx="72" cy="22" r="6" fill="#28c840"/>
-    <text class="mono" x="600" y="27" font-size="14" fill="#8796a8" text-anchor="middle">joeylipton@sec: ~</text>
+    <text class="mono" x="600" y="27" font-size="14" fill="#8796a8" text-anchor="middle">jl64@arch: ~</text>
     <text class="mono" x="1172" y="27" font-size="13" fill="#5d6b7c" text-anchor="end">pgp 07B7 EE47 22AB 2C38</text>
 
     <!-- decorative: xxd of the tagline -->
@@ -47,7 +47,7 @@
     </g>
 
     <text class="mono in d1" x="56" y="104" font-size="22"><tspan fill="#5ee28f">$</tspan><tspan fill="#c9d4df"> whoami</tspan></text>
-    <text class="mono in d2" x="52" y="184" font-size="80" font-weight="700" fill="#e6edf3" letter-spacing="-1">joeylipton</text>
+    <text class="mono in d2" x="52" y="184" font-size="80" font-weight="700" fill="#e6edf3" letter-spacing="-1">Harman Sohi</text>
     <text class="mono in d3" x="56" y="232" font-size="24"><tspan fill="#5ee28f" font-weight="700">Senior Security Engineer</tspan><tspan fill="#8796a8"> · small, sharp Linux tools</tspan></text>
 
     <text class="mono in d4" x="56" y="292" font-size="20"><tspan fill="#5ee28f">$</tspan><tspan fill="#c9d4df"> ls ~/tools</tspan></text>
